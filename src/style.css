@@ -1,0 +1,28 @@
+.wf-search, .wf-reopen {
+  box-sizing: border-box;
+  color: inherit;
+  background: var(--wf-bg, transparent);
+  border: 1px solid var(--wf-border, #8888);
+  border-radius: 9px;
+  padding: 4px;
+  font: inherit;
+}
+.wf-search { display:flex; align-items:center; min-width:0; gap:2px }
+.wf-search input {
+  flex: 1 1 6rem;
+  font: inherit;
+  min-width: 0;
+  background: none;
+  color: inherit;
+  border: 0;
+  padding: 6px 8px;
+  outline: 0;
+}
+.wf-search:focus-within { border-color:var(--wf-accent, currentColor) }
+.wf-search button, .wf-reopen { cursor:pointer; padding: 4px 10px; min-height:36px }
+.wf-search button { background:none; border:0; border-radius:5px; font:500 19px/1 system-ui; color:inherit }
+.wf-search button:hover:not(:disabled), .wf-reopen:hover { background-color: #8883 }
+.wf-search button:disabled { opacity:.4; cursor:default }
+.wf-count { padding-inline:6px; font-size:.8em; opacity:.82; white-space:nowrap; font-variant-numeric:tabular-nums }
+.wf-match { background:var(--wf-hit, #f8df92); color:var(--wf-ink, #201b11); border-radius:2px }
+.wf-match[data-active="true"] { background:var(--wf-accent, #ffab4c); color:var(--wf-active-ink, #121212) }
