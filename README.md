@@ -2,7 +2,7 @@
 
 <h3 align="center">Find a row before React mounts it.</h3>
 
-<p align="center"><strong><a href="https://xrs0.github.io/windowfind/">Live demo</a></strong> &nbsp; · &nbsp; <a href="#install">Install</a> &nbsp; · &nbsp; <a href="docs/recipes.md">Recipes</a> &nbsp; · &nbsp; <a href="demo/main.tsx">Example app</a> &nbsp; · &nbsp; <a href="https://github.com/XRS0/windowfind/releases/tag/v0.2.0">v0.2.0</a></p>
+<p align="center"><strong><a href="https://xrs0.github.io/windowfind/">Live demo</a></strong> &nbsp; · &nbsp; <a href="https://github.com/XRS0/windowfind/releases/download/v0.2.0/windowfind.html">Offline HTML</a> &nbsp; · &nbsp; <a href="#install">Install</a> &nbsp; · &nbsp; <a href="docs/recipes.md">Recipes</a> &nbsp; · &nbsp; <a href="demo/main.tsx">Example app</a> &nbsp; · &nbsp; <a href="https://github.com/XRS0/windowfind/releases/tag/v0.2.0">v0.2.0</a></p>
 
 WindowFind searches the strings behind a virtualized list. Your virtualizer scrolls to the result, and the matching text lights up when the row appears.
 
