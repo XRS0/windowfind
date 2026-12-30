@@ -1,7 +1,7 @@
 {
   "name": "@xrs0/windowfind",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Find text and jump between matches across a virtualized React list.",
   "type": "module",
   "main": "./dist/index.js",

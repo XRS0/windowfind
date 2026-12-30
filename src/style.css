@@ -26,3 +26,13 @@
 .wf-count { padding-inline:6px; font-size:.8em; opacity:.82; white-space:nowrap; font-variant-numeric:tabular-nums }
 .wf-match { background:var(--wf-hit, #f8df92); color:var(--wf-ink, #201b11); border-radius:2px }
 .wf-match[data-active="true"] { background:var(--wf-accent, #ffab4c); color:var(--wf-active-ink, #121212) }
+.wf-search { flex-wrap:wrap }
+.wf-search input { min-width:6em }
+.wf-search button { display:inline-grid; place-items:center; min-width:34px; padding:4px 6px }
+.wf-search button:focus-visible { outline:2px solid currentColor; outline-offset:-2px }
+.wf-options { display:flex; gap:2px }
+.wf-options button { font:600 14px/1 system-ui }
+.wf-options button span { border-bottom:1px solid; padding-bottom:1px }
+.wf-options button[aria-pressed=true],.wf-options button[aria-pressed=true]:hover {
+  background:var(--wf-accent,#ffab4c); color:var(--wf-active-ink,#121212);
+}
